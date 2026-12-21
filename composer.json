@@ -1,15 +1,54 @@
 {
     "name": "larapack/attribute-hashing",
-    "description": "Allows you to define what attributes in your Eloquent Model which should be hashed.",
-    "keywords": ["package", "laravel", "larapack", "hash", "hashing", "attribute"],
+    "description": "Hash chosen Eloquent attributes, such as passwords, whenever they are set (Laravel 6 – 10).",
+    "keywords": [
+        "laravel",
+        "eloquent",
+        "hash",
+        "hashing",
+        "password",
+        "attribute",
+        "larapack"
+    ],
     "license": "MIT",
-    "type": "package",
+    "type": "library",
+    "homepage": "https://github.com/larapack/attribute-hashing",
+    "support": {
+        "issues": "https://github.com/larapack/attribute-hashing/issues",
+        "source": "https://github.com/larapack/attribute-hashing"
+    },
+    "authors": [
+        {
+            "name": "Mark Topper",
+            "email": "hi@webman.io"
+        }
+    ],
     "require": {
-        "larapack/attribute-manipulation": "1.*"
+        "php": "^7.2 || ^8.0",
+        "illuminate/database": "^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0",
+        "illuminate/hashing": "^6.0 || ^7.0 || ^8.0 || ^9.0 || ^10.0",
+        "larapack/attribute-manipulation": "^1.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
+        "phpunit/phpunit": "^8.5.21 || ^9.5.10 || ^10.5"
     },
     "autoload": {
         "psr-4": {
-            "": "src/"
+            "Larapack\\AttributeHashing\\": "src/"
         }
-    }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larapack\\AttributeHashing\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }
