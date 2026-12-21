@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> Laravel now does this out of the box with the [`hashed` cast](https://laravel.com/docs/eloquent-mutators#attribute-casting) (Laravel 10+). The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 # attribute-hashing
 Allows you to define what attributes in your Eloquent Model which should be hashed.
 
